@@ -21,8 +21,10 @@ private:
     std::vector<ResponseUnit*> availableUnits;
 
 public:
-    Dispatcher(const std::string& name);
-
+    Dispatcher(const std::string& name);    
+    
+    void addIncident(Incident* incident);
+    
     void assignUnit(Incident* incident, ResponseUnit* unit);
     void viewIncidents() const;
     void closeIncident(int incidentID);
